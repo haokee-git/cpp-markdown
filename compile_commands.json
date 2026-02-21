@@ -1,0 +1,22 @@
+[
+  {
+    "directory": "d:/cpp-markdown/cli/cpp",
+    "file": "d:/cpp-markdown/cli/cpp/wrapper.cpp",
+    "arguments": [
+      "g++",
+      "-std=c++14",
+      "-shared",
+      "-D_WIN32",
+      "-DWIN64",
+      "-DWIN32",
+      "-Id:/cpp-markdown/lib",
+      "-ID:/Program Files/mingw64/x86_64-w64-mingw32/include",
+      "-ID:/Program Files/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++",
+      "-ID:/Program Files/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32",
+      "-ID:/Program Files/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/backward",
+      "-ID:/Program Files/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include",
+      "-ID:/Program Files/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed",
+      "d:/cpp-markdown/cli/cpp/wrapper.cpp"
+    ]
+  }
+]

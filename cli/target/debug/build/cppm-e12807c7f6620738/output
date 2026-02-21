@@ -1,0 +1,5 @@
+  正在创建库 D:\cpp-markdown\cli\target\debug\build\cppm-e12807c7f6620738\out\cppm_wrapper.lib 和对象 D:\cpp-markdown\cli\target\debug\build\cppm-e12807c7f6620738\out\cppm_wrapper.exp
+cargo:rustc-link-search=D:\cpp-markdown\cli\target\debug\build\cppm-e12807c7f6620738\out
+cargo:rustc-link-lib=cppm_wrapper
+cargo:rerun-if-changed=cpp/wrapper.cpp
+cargo:rerun-if-changed=../lib

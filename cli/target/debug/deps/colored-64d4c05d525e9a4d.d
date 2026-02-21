@@ -1,0 +1,12 @@
+D:\cpp-markdown\cli\target\debug\deps\libcolored-64d4c05d525e9a4d.rmeta: C:\Users\李宥霆\.cargo\registry\src\index.crates.io-6f17d22bba15001f\colored-2.2.0\src/lib.rs C:\Users\李宥霆\.cargo\registry\src\index.crates.io-6f17d22bba15001f\colored-2.2.0\src\color.rs C:\Users\李宥霆\.cargo\registry\src\index.crates.io-6f17d22bba15001f\colored-2.2.0\src\control.rs C:\Users\李宥霆\.cargo\registry\src\index.crates.io-6f17d22bba15001f\colored-2.2.0\src\error.rs C:\Users\李宥霆\.cargo\registry\src\index.crates.io-6f17d22bba15001f\colored-2.2.0\src\style.rs C:\Users\李宥霆\.cargo\registry\src\index.crates.io-6f17d22bba15001f\colored-2.2.0\src\customcolors.rs
+
+D:\cpp-markdown\cli\target\debug\deps\libcolored-64d4c05d525e9a4d.rlib: C:\Users\李宥霆\.cargo\registry\src\index.crates.io-6f17d22bba15001f\colored-2.2.0\src/lib.rs C:\Users\李宥霆\.cargo\registry\src\index.crates.io-6f17d22bba15001f\colored-2.2.0\src\color.rs C:\Users\李宥霆\.cargo\registry\src\index.crates.io-6f17d22bba15001f\colored-2.2.0\src\control.rs C:\Users\李宥霆\.cargo\registry\src\index.crates.io-6f17d22bba15001f\colored-2.2.0\src\error.rs C:\Users\李宥霆\.cargo\registry\src\index.crates.io-6f17d22bba15001f\colored-2.2.0\src\style.rs C:\Users\李宥霆\.cargo\registry\src\index.crates.io-6f17d22bba15001f\colored-2.2.0\src\customcolors.rs
+
+D:\cpp-markdown\cli\target\debug\deps\colored-64d4c05d525e9a4d.d: C:\Users\李宥霆\.cargo\registry\src\index.crates.io-6f17d22bba15001f\colored-2.2.0\src/lib.rs C:\Users\李宥霆\.cargo\registry\src\index.crates.io-6f17d22bba15001f\colored-2.2.0\src\color.rs C:\Users\李宥霆\.cargo\registry\src\index.crates.io-6f17d22bba15001f\colored-2.2.0\src\control.rs C:\Users\李宥霆\.cargo\registry\src\index.crates.io-6f17d22bba15001f\colored-2.2.0\src\error.rs C:\Users\李宥霆\.cargo\registry\src\index.crates.io-6f17d22bba15001f\colored-2.2.0\src\style.rs C:\Users\李宥霆\.cargo\registry\src\index.crates.io-6f17d22bba15001f\colored-2.2.0\src\customcolors.rs
+
+C:\Users\李宥霆\.cargo\registry\src\index.crates.io-6f17d22bba15001f\colored-2.2.0\src/lib.rs:
+C:\Users\李宥霆\.cargo\registry\src\index.crates.io-6f17d22bba15001f\colored-2.2.0\src\color.rs:
+C:\Users\李宥霆\.cargo\registry\src\index.crates.io-6f17d22bba15001f\colored-2.2.0\src\control.rs:
+C:\Users\李宥霆\.cargo\registry\src\index.crates.io-6f17d22bba15001f\colored-2.2.0\src\error.rs:
+C:\Users\李宥霆\.cargo\registry\src\index.crates.io-6f17d22bba15001f\colored-2.2.0\src\style.rs:
+C:\Users\李宥霆\.cargo\registry\src\index.crates.io-6f17d22bba15001f\colored-2.2.0\src\customcolors.rs:
